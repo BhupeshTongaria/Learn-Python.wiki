@@ -38,7 +38,7 @@ print("Done")
   use #
 
 ### write a program to take wright as input and convert to Kg or LBS 
-
+```python
 weight = float(input("Enter your weight "))
 unit = input("your weight is in Kg or Lbs")
 
