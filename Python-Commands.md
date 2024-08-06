@@ -1,3 +1,5 @@
+### input and outputs
+
 name = input ("whats's your name ")
 Print("Hello world" + name)
 age=20
@@ -9,11 +11,11 @@ A= input("input first number ")
 B= input("input second number ")
 print(float(A)+float(B))
 -------------------------------------
+
 ### Types of data in python 
 Number (int, float ), String , Boolean , 
 
 ### Operators :
-
 X *= 3
 >=
 ==
@@ -32,6 +34,7 @@ print("Done")
 
 ### use comments 
   use #
+
 ### write a program to take wright as input and convert to Kg or LBS 
 
 weight = float(input("Enter your weight "))
