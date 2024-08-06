@@ -39,18 +39,19 @@ print("Done")
   use #
 
 ### write a program to take wright as input and convert to Kg or LBS 
-```python
 weight = float(input("Enter your weight "))
-unit = input("your weight is in Kg or Lbs")
+unit = input("your weight is in Kg or Lbs ")
 
-if unit.lower() == kg:
-   float w= weight*2.2
-   print("your weight in lbs is: "+ str(w))
-elif unit.lower()==lbs: 
-   float p= weight/2.2
-   print("your weight in kg is: "+ str(p))
-elif:
-   print("enter correct units")
+if unit.lower() == 'kg':
+    w = weight*2.2
+    print(w)
+    print("your weight in lbs is: " + str(w))
+elif unit.lower() == 'lbs':
+    p= float(weight/2.2)
+    print(p)
+    print("your weight in kg is: " + str(p))
+else:
+    print("enter correct units")
 
 ### while loops 
 i=1
