@@ -3,7 +3,7 @@
 name = input ("whats's your name ")
 Print("Hello world" + name)
 age=20
-
+--
 A = "python"
 print(A.replace('y','4'))
 ------------------------------------
