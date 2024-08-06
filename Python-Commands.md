@@ -1,3 +1,4 @@
+```python
 ### input and outputs
 
 1. 
