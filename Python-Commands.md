@@ -1,16 +1,18 @@
 ### input and outputs
 
+1. 
 name = input ("whats's your name ")
 Print("Hello world" + name)
 age=20
---
+
+2. 
 A = "python"
 print(A.replace('y','4'))
-------------------------------------
+
+3. 
 A= input("input first number ")
 B= input("input second number ")
 print(float(A)+float(B))
--------------------------------------
 
 ### Types of data in python 
 Number (int, float ), String , Boolean , 
