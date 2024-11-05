@@ -102,3 +102,35 @@ print(name)  # Output: 'perianths'
 2. **Immutable Data**: Tuples are used when the integrity of stored data is essential.
 
 --- 
+
+---
+
+### Sets in Python
+
+**Definition**: A set is an unordered collection of unique and immutable items.
+
+**Example**:
+```python
+setA = {'a.c', 'd', 1}
+emptyset = set()
+print(setA)  # Output: {1, 'd', 'a.c'}
+```
+
+**Creating a Set from a List**:
+```python
+listA = [1, 2, 3, 4, 'hedl']
+set_of_list = set(listA)
+print(listA)  # Output: [1, 2, 3, 4, 'hedl']
+print(set_of_list)  # Output: {1, 2, 3, 4, 'hedl'}
+```
+
+**Characteristics of Sets**:
+1. **Immutability of Elements**: While sets themselves can be modified (e.g., adding or removing elements), the items inside the set must be immutable.
+2. **Unordered**: Sets do not maintain any specific order of elements.
+3. **No Duplicates**: Sets do not allow duplicate items; any duplicate entries are automatically removed.
+
+**Common Use Cases**:
+1. **Email Lists**: Ensuring unique email addresses without duplicates.
+2. **Collections of Unique Items**: Ideal for cases where uniqueness of items is required.
+
+--- 
