@@ -45,8 +45,6 @@ True
 
 ---
 
-Here's how the Git wiki entry can be formatted:
-
 ---
 
 ### Tuples in Python
