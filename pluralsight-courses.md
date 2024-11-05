@@ -5,8 +5,29 @@
 
 ---
 
+
 # Data Structures in Python
 
+Here's a table in Git wiki format that outlines the differences between lists, tuples, and sets in Python:
+
+---
+
+## Differences Between Lists, Tuples, and Sets
+
+| **Feature**            | **List**                                  | **Tuple**                                  | **Set**                                |
+|------------------------|--------------------------------------------|--------------------------------------------|----------------------------------------|
+| **Mutability**         | Mutable (can be modified)                 | Immutable (cannot be modified)             | Mutable (elements can be added/removed, but elements themselves must be immutable) |
+| **Order Preservation** | Ordered                                   | Ordered                                   | Unordered                             |
+| **Duplicates**         | Allows duplicate elements                 | Allows duplicate elements                 | Does not allow duplicates             |
+| **Indexing**           | Supports indexing and slicing             | Supports indexing and slicing             | Does not support indexing             |
+| **Syntax**             | `[1, 2, 3]`                               | `(1, 2, 3)`                               | `{1, 2, 3}`                           |
+| **Use Case**           | General-purpose collection for items      | Useful for fixed data (e.g., coordinates) | Unique item collections (e.g., unique email addresses) |
+| **Performance**        | Slower than tuples for read operations    | Faster than lists for read operations     | Faster membership tests than lists    |
+| **Methods**            | Extensive built-in methods (e.g., `.append()`, `.remove()`, `.sort()`) | Fewer built-in methods (e.g., `.count()`, `.index()`) | Limited built-in methods (e.g., `.add()`, `.remove()`, `.union()`) |
+
+---
+
+This table provides a concise comparison of lists, tuples, and sets, highlighting their differences and common use cases.
 ## 1. Lists
 
 **Definition**: A list is an ordered collection of elements that can store multiple data types.
