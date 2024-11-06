@@ -122,11 +122,3 @@ Piyush - Weekly Salary: $600.00
 
 This example demonstrates the use of **inheritance** to extend functionality and calculate weekly salaries for different types of employees.
 ```
-
-### Key Features of the Git Wiki Conversion:
-- **Headers**: Used Markdown headers (like `#` and `##`) to structure the content for better readability.
-- **Code Blocks**: Enclosed Python code in triple backticks (```) for proper formatting in the Git wiki.
-- **Explanations**: Provided detailed explanations of the classes, methods, and attributes with examples of how to use them.
-- **Example Output**: Showed what the output would look like for better clarity on the functionality.
-
-This format should work well for displaying code and documentation in a Git wiki, making it easy for others to understand the purpose and usage of the classes.
