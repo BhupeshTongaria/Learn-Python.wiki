@@ -4,7 +4,22 @@
 **Python package created**: [learn-python-package-bhupesh](https://pypi.org/project/learn-python-package-bhupesh/)
 
 ---
+```
+Python Tutorials : Pluralsight
+- Learnt about global and local installations  of Python
+- How Python uses the .exe file 
+- Use Python in Bash , cmmand proompt  
+- how to run Python scripts using bash directly , the calculator example . [baiscially creating an exuctabel of python itself , which is called in bash using the command 'python file.py']
+1. Run Python and Explore Data Types
+created programs for age calculor and Tax calculator 
+primitive data types : int, string ,float 
+-Keywords: 
+Arguments : the arguments i am passing int he function : for ex: in print (A): A is the argument si am passing [and print is the built in Python fucntion called in this instance ]
 
+2. Python packages and Data structures 
+Packages: Modules designed to be Imported and resued in other pyhton  files 
+-differnet types of naming conventions : camel(myName) ,snake(_), kebab(name-my)
+```
 
 # Data Structures in Python
 
